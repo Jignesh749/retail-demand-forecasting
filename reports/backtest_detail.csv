@@ -1,0 +1,33 @@
+series,origin,model,mape,mase
+us_retail,2012-05,Seasonal naive,3.495,0.909
+us_retail,2012-05,Holt-Winters (ETS),1.717,0.445
+us_retail,2012-05,"SARIMA(1,1,1)(0,1,1)12",1.184,0.309
+us_retail,2012-05,XGBoost (lag features),10.863,2.825
+us_retail,2013-05,Seasonal naive,3.554,0.973
+us_retail,2013-05,Holt-Winters (ETS),1.372,0.378
+us_retail,2013-05,"SARIMA(1,1,1)(0,1,1)12",1.14,0.309
+us_retail,2013-05,XGBoost (lag features),2.356,0.647
+us_retail,2014-05,Seasonal naive,3.46,0.976
+us_retail,2014-05,Holt-Winters (ETS),1.157,0.315
+us_retail,2014-05,"SARIMA(1,1,1)(0,1,1)12",1.6,0.442
+us_retail,2014-05,XGBoost (lag features),1.174,0.336
+us_retail,2015-05,Seasonal naive,2.668,0.771
+us_retail,2015-05,Holt-Winters (ETS),1.236,0.357
+us_retail,2015-05,"SARIMA(1,1,1)(0,1,1)12",1.011,0.289
+us_retail,2015-05,XGBoost (lag features),1.422,0.399
+pharmacy,2004-06,Seasonal naive,12.008,2.22
+pharmacy,2004-06,Holt-Winters (ETS),4.12,0.742
+pharmacy,2004-06,"SARIMA(1,1,1)(0,1,1)12",3.514,0.602
+pharmacy,2004-06,XGBoost (lag features),5.543,0.946
+pharmacy,2005-06,Seasonal naive,7.963,1.467
+pharmacy,2005-06,Holt-Winters (ETS),4.909,0.848
+pharmacy,2005-06,"SARIMA(1,1,1)(0,1,1)12",5.156,0.865
+pharmacy,2005-06,XGBoost (lag features),6.597,1.113
+pharmacy,2006-06,Seasonal naive,15.416,3.129
+pharmacy,2006-06,Holt-Winters (ETS),10.187,2.086
+pharmacy,2006-06,"SARIMA(1,1,1)(0,1,1)12",9.211,1.87
+pharmacy,2006-06,XGBoost (lag features),9.815,1.959
+pharmacy,2007-06,Seasonal naive,14.681,2.905
+pharmacy,2007-06,Holt-Winters (ETS),7.614,1.45
+pharmacy,2007-06,"SARIMA(1,1,1)(0,1,1)12",8.422,1.604
+pharmacy,2007-06,XGBoost (lag features),12.87,2.497

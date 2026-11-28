@@ -1,0 +1,38 @@
+{
+  "us_retail": {
+    "SARIMA(1,1,1)(0,1,1)12": {
+      "mape": 1.23,
+      "mase": 0.34
+    },
+    "Holt-Winters (ETS)": {
+      "mape": 1.37,
+      "mase": 0.37
+    },
+    "Seasonal naive": {
+      "mape": 3.29,
+      "mase": 0.91
+    },
+    "XGBoost (lag features)": {
+      "mape": 3.95,
+      "mase": 1.05
+    }
+  },
+  "pharmacy": {
+    "SARIMA(1,1,1)(0,1,1)12": {
+      "mape": 6.58,
+      "mase": 1.24
+    },
+    "Holt-Winters (ETS)": {
+      "mape": 6.71,
+      "mase": 1.28
+    },
+    "XGBoost (lag features)": {
+      "mape": 8.71,
+      "mase": 1.63
+    },
+    "Seasonal naive": {
+      "mape": 12.52,
+      "mase": 2.43
+    }
+  }
+}
